@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS of coherent oscillations of cerebral blood volume (Tgavalekos et al. 2019)",
+  "description": "Near-infrared spectroscopy (fNIRS) recordings from 22 healthy adults, capturing changes in total hemoglobin concentration (delta [HbT]) in the prefrontal cortex alongside systemic arterial blood pressure measured by finger plethysmography. The data support frequency-resolved analysis of coherent oscillations between cerebral blood volume and arterial pressure during a cuff-based protocol. This is a BIDS-NIRS (SNIRF) conversion of a public figshare release.",
+  "methods_description": "Prefrontal fNIRS at wavelengths of 690 and 830 nm yielded delta [HbT] time traces (micromolar). Finger plethysmography recorded arterial blood pressure and heart rate, and a cuff signal was recorded. Sampling rates varied between files (about 6.25 to 12.5 Hz). Tables were converted to SNIRF 1.1 without filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Kristen T. Tgavalekos": {},
     "Thao Pham": {},
@@ -8,6 +13,31 @@
     "Angelo Sassaroli": {},
     "Sergio Fantini": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "cerebral blood volume"
+    },
+    {
+      "term": "total hemoglobin"
+    },
+    {
+      "term": "arterial blood pressure"
+    },
+    {
+      "term": "coherent oscillations"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1371/journal.pone.0211710",
@@ -25,48 +55,27 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "17.19 MB (23 files)"
+    "67.40 MB (58 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tif",
+    ".tsv",
+    ".txt",
+    ".xls",
+    ".xlsx"
   ],
-  "description": "Near-infrared spectroscopy recordings of prefrontal cerebral total hemoglobin concentration changes (delta [HbT]) from 22 healthy human subjects, acquired together with systemic arterial blood pressure measured by finger plethysmography. The data support frequency-resolved analysis of the dynamic relationship between cerebral blood volume and arterial pressure oscillations, induced by a cuff paradigm. This copy is a BIDS-NIRS (SNIRF) conversion of a public figshare/PLOS ONE data release.",
-  "methods_description": "Prefrontal cortex NIRS (wavelengths 690 and 830 nm) recorded delta [HbT] in micromolar, with arterial blood pressure measured by finger plethysmography during a cuff task. Signal tables were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "cerebral blood volume"
-    },
-    {
-      "term": "arterial blood pressure"
-    },
-    {
-      "term": "total hemoglobin"
-    },
-    {
-      "term": "cerebral autoregulation"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    }
-  ],
-  "source_hash": "9696ba88acb7033584f4507bcab32eb8c161790651c9511a0d53a1354786dc36"
+  "source_hash": "d32413ed76eba1f4cb4deab4cc4907536e06323702f66977113f761bbfaaee45"
 }
