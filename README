@@ -60,3 +60,9 @@ We report a study on twenty-two healthy human subjects of the dynamic relationsh
 - cuff, heart rate and blood pressure columns are not converted (no events); sampling interval differs between files (census 6.25, 9.93, 12.5 Hz), time is taken from the time column.
 - the 2 .xls and 10 .tif files of the collection are not converted.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/figshare_4398278/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/qc/: unit check OK; channel layout VARIES, 0 outlier recordings.
+- sourcedata/paper/10.1371_journal.pone.0211710.pdf: open-access PDF of the paper (CC-BY).

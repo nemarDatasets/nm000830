@@ -1,0 +1,1082 @@
+{
+  "id": "figshare_collection_4398278",
+  "cid": "figshare_collection:4398278",
+  "format": "table",
+  "formats_seen": {
+    "table": 22,
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 22,
+  "recordings": [
+    {
+      "bids": "sub-01/nirs/sub-01_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 11461,
+      "n_times_out": 11461,
+      "n_ch_src": 8,
+      "n_ch_out": 8,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.930599999999034,
+      "fs_out": 9.930599999999034,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 9.9306,
+      "duration_s": 1154.11,
+      "pos_dim": 0,
+      "n_channels": 8,
+      "types": {
+        "MISC": 8
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 30977,
+      "n_times_out": 30977,
+      "n_ch_src": 8,
+      "n_ch_out": 8,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.93059999999623,
+      "fs_out": 9.93059999999623,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 9.9306,
+      "duration_s": 3119.35,
+      "pos_dim": 0,
+      "n_channels": 8,
+      "types": {
+        "MISC": 8
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 31004,
+      "n_times_out": 31004,
+      "n_ch_src": 8,
+      "n_ch_out": 8,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.93059999999623,
+      "fs_out": 9.93059999999623,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 9.9306,
+      "duration_s": 3122.07,
+      "pos_dim": 0,
+      "n_channels": 8,
+      "types": {
+        "MISC": 8
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 31265,
+      "n_times_out": 31265,
+      "n_ch_src": 8,
+      "n_ch_out": 8,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.93059999999623,
+      "fs_out": 9.93059999999623,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 9.9306,
+      "duration_s": 3148.35,
+      "pos_dim": 0,
+      "n_channels": 8,
+      "types": {
+        "MISC": 8
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 23437,
+      "n_times_out": 23437,
+      "n_ch_src": 8,
+      "n_ch_out": 8,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.93059999999623,
+      "fs_out": 9.93059999999623,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 9.9306,
+      "duration_s": 2360.08,
+      "pos_dim": 0,
+      "n_channels": 8,
+      "types": {
+        "MISC": 8
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 23437,
+      "n_times_out": 23437,
+      "n_ch_src": 8,
+      "n_ch_out": 8,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.93059999999623,
+      "fs_out": 9.93059999999623,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 9.9306,
+      "duration_s": 2360.08,
+      "pos_dim": 0,
+      "n_channels": 8,
+      "types": {
+        "MISC": 8
+      }
+    },
+    {
+      "bids": "sub-07/nirs/sub-07_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 23511,
+      "n_times_out": 23511,
+      "n_ch_src": 8,
+      "n_ch_out": 8,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.93059999999623,
+      "fs_out": 9.93059999999623,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 9.9306,
+      "duration_s": 2367.53,
+      "pos_dim": 0,
+      "n_channels": 8,
+      "types": {
+        "MISC": 8
+      }
+    },
+    {
+      "bids": "sub-08/nirs/sub-08_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 27663,
+      "n_times_out": 27663,
+      "n_ch_src": 8,
+      "n_ch_out": 8,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.93059999999623,
+      "fs_out": 9.93059999999623,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 9.9306,
+      "duration_s": 2785.63,
+      "pos_dim": 0,
+      "n_channels": 8,
+      "types": {
+        "MISC": 8
+      }
+    },
+    {
+      "bids": "sub-09/nirs/sub-09_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 17755,
+      "n_times_out": 17755,
+      "n_ch_src": 1,
+      "n_ch_out": 1,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 12.500000000011369,
+      "fs_out": 12.500000000011369,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 12.5,
+      "duration_s": 1420.63,
+      "pos_dim": 0,
+      "n_channels": 1,
+      "types": {
+        "MISC": 1
+      }
+    },
+    {
+      "bids": "sub-10/nirs/sub-10_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 18187,
+      "n_times_out": 18187,
+      "n_ch_src": 1,
+      "n_ch_out": 1,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.93059999999623,
+      "fs_out": 9.93059999999623,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 9.9306,
+      "duration_s": 1831.41,
+      "pos_dim": 0,
+      "n_channels": 1,
+      "types": {
+        "MISC": 1
+      }
+    },
+    {
+      "bids": "sub-11/nirs/sub-11_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 8385,
+      "n_times_out": 8385,
+      "n_ch_src": 1,
+      "n_ch_out": 1,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.930599999999734,
+      "fs_out": 9.930599999999734,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 9.9306,
+      "duration_s": 844.36,
+      "pos_dim": 0,
+      "n_channels": 1,
+      "types": {
+        "MISC": 1
+      }
+    },
+    {
+      "bids": "sub-12/nirs/sub-12_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 13113,
+      "n_times_out": 13113,
+      "n_ch_src": 1,
+      "n_ch_out": 1,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 9.93059999999623,
+      "fs_out": 9.93059999999623,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 9.9306,
+      "duration_s": 1320.46,
+      "pos_dim": 0,
+      "n_channels": 1,
+      "types": {
+        "MISC": 1
+      }
+    },
+    {
+      "bids": "sub-13/nirs/sub-13_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 12172,
+      "n_times_out": 12172,
+      "n_ch_src": 1,
+      "n_ch_out": 1,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 12.500000000000266,
+      "fs_out": 12.500000000000266,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 12.5,
+      "duration_s": 973.76,
+      "pos_dim": 0,
+      "n_channels": 1,
+      "types": {
+        "MISC": 1
+      }
+    },
+    {
+      "bids": "sub-14/nirs/sub-14_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 12336,
+      "n_times_out": 12336,
+      "n_ch_src": 1,
+      "n_ch_out": 1,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 12.500000000000266,
+      "fs_out": 12.500000000000266,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 12.5,
+      "duration_s": 986.88,
+      "pos_dim": 0,
+      "n_channels": 1,
+      "types": {
+        "MISC": 1
+      }
+    },
+    {
+      "bids": "sub-15/nirs/sub-15_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 12120,
+      "n_times_out": 12120,
+      "n_ch_src": 1,
+      "n_ch_out": 1,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 12.500000000000266,
+      "fs_out": 12.500000000000266,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 12.5,
+      "duration_s": 969.6,
+      "pos_dim": 0,
+      "n_channels": 1,
+      "types": {
+        "MISC": 1
+      }
+    },
+    {
+      "bids": "sub-16/nirs/sub-16_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 12220,
+      "n_times_out": 12220,
+      "n_ch_src": 1,
+      "n_ch_out": 1,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 12.500000000000266,
+      "fs_out": 12.500000000000266,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 12.5,
+      "duration_s": 977.6,
+      "pos_dim": 0,
+      "n_channels": 1,
+      "types": {
+        "MISC": 1
+      }
+    },
+    {
+      "bids": "sub-17/nirs/sub-17_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 10170,
+      "n_times_out": 10170,
+      "n_ch_src": 1,
+      "n_ch_out": 1,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 12.500000000000266,
+      "fs_out": 12.500000000000266,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 12.5,
+      "duration_s": 813.6,
+      "pos_dim": 0,
+      "n_channels": 1,
+      "types": {
+        "MISC": 1
+      }
+    },
+    {
+      "bids": "sub-18/nirs/sub-18_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 10360,
+      "n_times_out": 10360,
+      "n_ch_src": 1,
+      "n_ch_out": 1,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 12.500000000000266,
+      "fs_out": 12.500000000000266,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 12.5,
+      "duration_s": 828.8,
+      "pos_dim": 0,
+      "n_channels": 1,
+      "types": {
+        "MISC": 1
+      }
+    },
+    {
+      "bids": "sub-19/nirs/sub-19_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 12398,
+      "n_times_out": 12398,
+      "n_ch_src": 1,
+      "n_ch_out": 1,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 12.500000000000266,
+      "fs_out": 12.500000000000266,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 12.5,
+      "duration_s": 991.84,
+      "pos_dim": 0,
+      "n_channels": 1,
+      "types": {
+        "MISC": 1
+      }
+    },
+    {
+      "bids": "sub-20/nirs/sub-20_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 12366,
+      "n_times_out": 12366,
+      "n_ch_src": 1,
+      "n_ch_out": 1,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 12.500000000000266,
+      "fs_out": 12.500000000000266,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 12.5,
+      "duration_s": 989.28,
+      "pos_dim": 0,
+      "n_channels": 1,
+      "types": {
+        "MISC": 1
+      }
+    },
+    {
+      "bids": "sub-21/nirs/sub-21_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 12456,
+      "n_times_out": 12456,
+      "n_ch_src": 1,
+      "n_ch_out": 1,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 12.500000000000266,
+      "fs_out": 12.500000000000266,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 12.5,
+      "duration_s": 996.48,
+      "pos_dim": 0,
+      "n_channels": 1,
+      "types": {
+        "MISC": 1
+      }
+    },
+    {
+      "bids": "sub-22/nirs/sub-22_task-cuff_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "n_times_src": 14180,
+      "n_times_out": 14180,
+      "n_ch_src": 1,
+      "n_ch_out": 1,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 6.250000000000133,
+      "fs_out": 6.250000000000133,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC "
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 6.25,
+      "duration_s": 2268.8,
+      "pos_dim": 0,
+      "n_channels": 1,
+      "types": {
+        "MISC": 1
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 22
+  },
+  "subjects": 22,
+  "subjects_census": "22",
+  "subjects_expected": null,
+  "hours": 10.175,
+  "n_ok": 22,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 26.4
+}

@@ -1,0 +1,38 @@
+{
+ "reader": "table",
+ "include_regex": "pone\\.0211710\\.s\\d{3}\\.xlsx$",
+ "table": {
+  "kind": "xlsx",
+  "sheet": "time_traces",
+  "skiprows": 0,
+  "header": true,
+  "time_col": "time (s)",
+  "time_scale": 1,
+  "columns": "^Ch_\\d+[-:] delta \\[Hb[OTR]\\]",
+  "kind_map": {
+   "HbT": "\\[HbT\\]",
+   "HbO": "\\[HbO\\]",
+   "HbR": "\\[HbR\\]"
+  },
+  "channel_regex": "^Ch_(\\d+)[-:]",
+  "unit": "uM",
+  "unit_source": "column name 'Ch_1- delta [HbT] (micromolar)'"
+ },
+ "subject_regex": "pone\\.0211710\\.s(\\d{3})\\.xlsx$",
+ "task": "cuff",
+ "name": "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects",
+ "license": "CC-BY-4.0",
+ "table_note": "PLOS ONE S-file workbook, sheet time_traces: time (s), cuff (normalized), heart rate (bpm), blood pressure (mmHg) and Ch_<k>- delta [HbT] (micromolar) columns; other sheets (Ch_<k>_TF) are transfer-function results and are not converted.",
+ "participants_note": [
+  "The collection includes 'Table 1.xls' (Summary of subjects: subject number, sex, age, stimulation frequencies, number of channels, subject position); it is not converted into participants.tsv. That S-file sNNN belongs to subject NNN of Table 1 is assumed, not stated by the source."
+ ],
+ "known_gaps": [
+  "one S-file per recording; the S-file number is used as subject label (22 files, census participants 22), the file-to-participant mapping is not stated",
+  "12-column workbooks (s001-s008) hold 8 channels named 'Ch_<k>: delta [HbT] (micromolar)', the 5-column ones one channel 'Ch_1- delta [HbT] (micromolar)'; both spellings are selected",
+  "cuff, heart rate and blood pressure columns are not converted (no events); sampling interval differs between files (census 6.25, 9.93, 12.5 Hz), time is taken from the time column",
+  "the 2 .xls and 10 .tif files of the collection are not converted"
+ ],
+ "known_issues": [
+  "The release holds only total haemoglobin changes (delta [HbT], micromolar) and no HbO/HbR or raw intensity, so no SNIRF layout opens in MNE-Python: MNE reads processed data only as optical density or HbO/HbR and has no HbT channel type. The HbT values are stored as released (dataTypeLabel HbT, BIDS type MISC) and open with any SNIRF/HDF5 reader"
+ ]
+}

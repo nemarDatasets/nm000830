@@ -1,0 +1,70 @@
+{
+ "id": "figshare_collection_4398278",
+ "qc_version": "qc-1",
+ "n_recordings": 22,
+ "n_read": 22,
+ "channels_per_recording": {
+  "1": 14,
+  "8": 8
+ },
+ "n_subjects": 22,
+ "recordings_per_subject": {
+  "1": 22
+ },
+ "channels_per_subject_max": {
+  "1": 14,
+  "8": 8
+ },
+ "sources_used": {
+  "1": 14,
+  "8": 8
+ },
+ "detectors_used": {
+  "1": 14,
+  "8": 8
+ },
+ "sd_pairs": {
+  "1": 14,
+  "8": 8
+ },
+ "wavelengths": {
+  "690,830": 22
+ },
+ "channel_types_total": {
+  "hbt": 78
+ },
+ "channel_type_sets": {
+  "hbt:8": 8,
+  "hbt:1": 14
+ },
+ "short_pairs": {
+  "0": 22
+ },
+ "short_how": {
+  "3D distance < 15 mm": 22
+ },
+ "layout_signatures": 2,
+ "layout_main_share": 0.636,
+ "outlier_recordings": [],
+ "n_outlier_recordings": 0,
+ "outlier_subjects": [],
+ "channel_stats_overall": {
+  "n_channels_total": 78,
+  "pct_channels_flat_gt50": 0.0,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.0,
+  "sci_median_of_recordings": null,
+  "cardiac_frac_median_of_recordings": 0.26668,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [
+  "2 channel layouts; main layout in 64% of recordings; 8 recordings differ (8 with another channel count); 0 subjects have >1 layout",
+  "2 different channel-type mixes across recordings"
+ ],
+ "layout_verdict": "VARIES",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

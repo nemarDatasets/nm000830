@@ -1,0 +1,102 @@
+{
+ "id": "figshare_collection_4398278",
+ "n_files": 22,
+ "checked": 22,
+ "files": [
+  {
+   "file": "sub-01/nirs/sub-01_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-15/nirs/sub-15_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-21/nirs/sub-21_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  },
+  {
+   "file": "sub-22/nirs/sub-22_task-cuff_nirs.snirf",
+   "error": "read_raw_bids: RuntimeError: read_raw_snirf can only handle processed data in the form of optical density or HbO/HbR, but got type fhbt"
+  }
+ ],
+ "n_bad": 22,
+ "types_total": {},
+ "sfreqs": [],
+ "annotations_total": 0,
+ "verdict": "LOAD_FAIL",
+ "reason": "read_raw_bids:  read_raw_snirf can only handle processed data in the form of optical density or x22",
+ "seconds": 4.0
+}
