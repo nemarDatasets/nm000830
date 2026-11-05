@@ -1,0 +1,62 @@
+# Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+We report a study on twenty-two healthy human subjects of the dynamic relationship between cerebral hemoglobin concentration ([HbT]), measured with near-infrared spectroscopy (NIRS) in the prefrontal cortex, and systemic arterial blood pressure (ABP), measured with finger plethysmography. [HbT] is [...]
+
+## Source
+
+- Repository: figshare (figshare_collection:4398278)
+- Dataset DOI: https://doi.org/10.1371/journal.pone.0211710
+- Creators (repository metadata): Kristen T. Tgavalekos; Thao Pham; Nishanth Krishnamurthy; Angelo Sassaroli; Sergio Fantini
+- Publication year: 2019
+- Licence stated by the source: CC-BY-4.0
+- Associated paper: doi:10.1371/journal.pone.0211710 (Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects) [paper link (confirmed, repo;title)]
+
+## Contents of this copy
+
+- Recordings converted: 22 of 22 selected (table files in the release); subjects: 22; total duration: 10.175 h.
+- fNIRS recording files found by the census, by format: {'table': 22}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'tif': 10, 'xls': 2}. They stay available from the source repository.
+- Tasks (BIDS task labels): cuff.
+- BIDS channel types in the converted files (channel count over all runs): {'MISC': 78}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 22 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
+- The collection includes 'Table 1.xls' (Summary of subjects: subject number, sex, age, stimulation frequencies, number of channels, subject position); it is not converted into participants.tsv. That S-file sNNN belongs to subject NNN of Table 1 is assumed, not stated by the source.
+
+## Conversion
+
+- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR/HbT; BIDS types NIRSCWHBO/NIRSCWHBR, HbT as MISC); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a).
+- PLOS ONE S-file workbook, sheet time_traces: time (s), cuff (normalized), heart rate (bpm), blood pressure (mmHg) and Ch_<k>- delta [HbT] (micromolar) columns; other sheets (Ch_<k>_TF) are transfer-function results and are not converted.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 0 of 22 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC ; signal table without a probe layout: source/detector indices are the table channel numbers.
+
+## Known issues
+
+- 22 of 22 converted files do not open with mne.io.read_raw_snirf (MNE-Python): HbT (or another processed type) is in the main SNIRF data block and mne.io.read_raw_snirf reads only optical density or HbO/HbR there (the BIDS validator accepts them).
+- The release holds only total haemoglobin changes (delta [HbT], micromolar) and no HbO/HbR or raw intensity, so no SNIRF layout opens in MNE-Python: MNE reads processed data only as optical density or HbO/HbR and has no HbT channel type. The HbT values are stored as released (dataTypeLabel HbT, BIDS type MISC) and open with any SNIRF/HDF5 reader.
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (e) none.
+
+## Events
+
+- 0 events over all runs.
+- The fNIRS files of this release carry no event markers.
+
+## Known gaps
+
+- one S-file per recording; the S-file number is used as subject label (22 files, census participants 22), the file-to-participant mapping is not stated.
+- 12-column workbooks (s001-s008) hold 8 channels named 'Ch_<k>: delta [HbT] (micromolar)', the 5-column ones one channel 'Ch_1- delta [HbT] (micromolar)'; both spellings are selected.
+- cuff, heart rate and blood pressure columns are not converted (no events); sampling interval differs between files (census 6.25, 9.93, 12.5 Hz), time is taken from the time column.
+- the 2 .xls and 10 .tif files of the collection are not converted.
+

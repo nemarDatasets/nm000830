@@ -1,0 +1,9 @@
+name	type	source	detector	wavelength_nominal	units	status
+S1_D1 hbt	MISC	S1	D1	n/a	uM	good
+S2_D2 hbt	MISC	S2	D2	n/a	uM	good
+S3_D3 hbt	MISC	S3	D3	n/a	uM	good
+S4_D4 hbt	MISC	S4	D4	n/a	uM	good
+S5_D5 hbt	MISC	S5	D5	n/a	uM	good
+S6_D6 hbt	MISC	S6	D6	n/a	uM	good
+S7_D7 hbt	MISC	S7	D7	n/a	uM	good
+S8_D8 hbt	MISC	S8	D8	n/a	uM	good

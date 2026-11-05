@@ -1,0 +1,10 @@
+{
+  "TaskName": "cuff",
+  "SamplingFrequency": 6.25,
+  "NIRSChannelCount": 0,
+  "NIRSSourceOptodeCount": 1,
+  "NIRSDetectorOptodeCount": 1,
+  "RecordingDuration": 2268.8,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 1
+}
