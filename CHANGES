@@ -1,3 +1,9 @@
+1.0.2
+  - sourcedata/figshare_4398278/ unchanged (34 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "fNIRS of coherent oscillations of cerebral blood volume (Tgavalekos et al. 2019)" (was "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects").
+  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (34 files, 49,815,683 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

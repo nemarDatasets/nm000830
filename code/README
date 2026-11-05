@@ -6,4 +6,6 @@
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
 - review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
 - qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv, PNG plots); see qc/README.
+- processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
 - summary.json: conversion summary written by the converter.
+- Left out by the privacy screen (6 files): code/conversion/scripts/fnirs_bids/convert.py (forbidden_token); code/conversion/scripts/fnirs_bids/dataset_text.py (forbidden_token); code/conversion/scripts/fnirs_bids/readers_table.py (forbidden_token); code/conversion/scripts/fnirs500/census.py (forbidden_token); code/conversion/scripts/fnirs500/harvest_sources.py (forbidden_token); code/pipeline/qc.py (forbidden_token)

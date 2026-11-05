@@ -2,8 +2,8 @@
 
 - cid: figshare_collection:4398278 | family: table | census format: generic:xlsx | device: unknown | licence: unknown | census hours 10.18 | census participants 22
 - BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/figshare_collection_4398278/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/da40747979/scripts/fnirs_bids (commit da40747979)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/da40747979/scripts/fnirs_bids/configs/figshare_collection_4398278.json
+- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/ca02b73ce3/scripts/fnirs_bids (commit ca02b73ce3)
+- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/ca02b73ce3/scripts/fnirs_bids/configs/figshare_collection_4398278.json
 
 ## Gate report
 ```json
@@ -35,7 +35,9 @@
   "src_stim_rows": 0,
   "duplicate_rows": 0,
   "placeholder_rows": 0,
-  "from_source_events_tsv": 0
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
  },
  "warnings": [],
  "privacy": {
@@ -45,7 +47,7 @@
   "tokens_checked": 0
  },
  "files": 115,
- "bytes": 18049926,
+ "bytes": 18050377,
  "subjects": 22,
  "hours": 10.175,
  "verdict": "GATE_OK",
@@ -64,6 +66,9 @@
 - aggregates over recordings: {'data_exact': 22, 'time_equal': 22, 'mne_ok': 0, 'optodes_differ_from_first_run': 0, 'pos_dim_0': 22, 'events_from_reader_stim': 22}
 
 ## Tree (top level + first subject; tree total 115 files)
+- .git
+- .gitignore
+- .nemar
 - README
 - code
 - dataset_description.json
@@ -86,9 +91,6 @@
 - sub-15
 - sub-16
 - sub-17
-- sub-18
-- sub-19
-- sub-20
 
 ## dataset_description.json
 ```
@@ -110,7 +112,7 @@
   "GeneratedBy": [
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "da40747979",
+      "Version": "ca02b73ce3",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
@@ -183,7 +185,7 @@ We report a study on twenty-two healthy human subjects of the dynamic relationsh
 
 - Recordings converted: 22 of 22 selected (table files in the release); subjects: 22; total duration: 10.175 h.
 - fNIRS recording files found by the census, by format: {'table': 22}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'xlsx': 22, 'tif': 10, 'xls': 2}. They stay available from the source repository.
+- Other files in the release, not converted (file type: count, from the census inventory): {'tif': 10, 'xls': 2}. They stay available from the source repository.
 - Tasks (BIDS task labels): cuff.
 - BIDS channel types in the converted files (channel count over all runs): {'MISC': 78}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
 
@@ -194,13 +196,18 @@ We report a study on twenty-two healthy human subjects of the dynamic relationsh
 
 ## Conversion
 
-- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR/HbT; BIDS types NIRSCWHBO/NIRSCWHBR, HbT as MISC); values are unchanged. The tables carry no probe layout, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions exist (optodes n/a). Event codes from the marker column became stim groups; durations are n/a.
+- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR/HbT; BIDS types NIRSCWHBO/NIRSCWHBR, HbT as MISC); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a).
 - PLOS ONE S-file workbook, sheet time_traces: time (s), cuff (normalized), heart rate (bpm), blood pressure (mmHg) and Ch_<k>- delta [HbT] (micromolar) columns; other sheets (Ch_<k>_TF) are transfer-function results and are not converted.
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 0 of 22 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 - Notes from the readers: probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC ; signal table without a probe layout: source/detector indices are the table channel numbers.
+
+## Known issues
+
+- 22 of 22 converted files do not open with mne.io.read_raw_snirf (MNE-Python): HbT (or another processed type) is in the main SNIRF data block and mne.io.read_raw_snirf reads only optical density or HbO/HbR there (the BIDS validator accepts them).
+- The release holds only total haemoglobin changes (delta [HbT], micromolar) and no HbO/HbR or raw intensity, so no SNIRF layout opens in MNE-Python: MNE reads processed data only as optical density or HbO/HbR and has no HbT channel type. The HbT values are stored as released (dataTypeLabel HbT, BIDS type MISC) and open with any SNIRF/HDF5 reader.
 
 ## Optode positions
 
@@ -209,7 +216,7 @@ We report a study on twenty-two healthy human subjects of the dynamic relationsh
 
 ## Events
 
-- 0 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- 0 events over all runs.
 - The fNIRS files of this release carry no event markers.
 
 ## Known gaps

@@ -1,5 +1,5 @@
 {
-  "Name": "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects",
+  "Name": "fNIRS of coherent oscillations of cerebral blood volume (Tgavalekos et al. 2019)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
