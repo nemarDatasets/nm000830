@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Kristen T. Tgavalekos": {},
+    "Thao Pham": {},
+    "Nishanth Krishnamurthy": {},
+    "Angelo Sassaroli": {},
+    "Sergio Fantini": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1371/journal.pone.0211710",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000830",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000830",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "17.19 MB (23 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Near-infrared spectroscopy recordings of prefrontal cerebral total hemoglobin concentration changes (delta [HbT]) from 22 healthy human subjects, acquired together with systemic arterial blood pressure measured by finger plethysmography. The data support frequency-resolved analysis of the dynamic relationship between cerebral blood volume and arterial pressure oscillations, induced by a cuff paradigm. This copy is a BIDS-NIRS (SNIRF) conversion of a public figshare/PLOS ONE data release.",
+  "methods_description": "Prefrontal cortex NIRS (wavelengths 690 and 830 nm) recorded delta [HbT] in micromolar, with arterial blood pressure measured by finger plethysmography during a cuff task. Signal tables were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "cerebral blood volume"
+    },
+    {
+      "term": "arterial blood pressure"
+    },
+    {
+      "term": "total hemoglobin"
+    },
+    {
+      "term": "cerebral autoregulation"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    }
+  ],
+  "source_hash": "9696ba88acb7033584f4507bcab32eb8c161790651c9511a0d53a1354786dc36"
+}
