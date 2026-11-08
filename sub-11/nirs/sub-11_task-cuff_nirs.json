@@ -6,5 +6,6 @@
   "NIRSDetectorOptodeCount": 1,
   "RecordingDuration": 844.36,
   "RecordingType": "continuous",
-  "MiscChannelCount": 1
+  "MiscChannelCount": 1,
+  "Manufacturer": "ISS"
 }

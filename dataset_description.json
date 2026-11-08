@@ -26,5 +26,8 @@
       "DOI": "doi:10.1371/journal.pone.0211710"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0211710)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0211710).",
+  "EthicsApprovals": [
+    "The Tufts University Institutional Review Board approved the experimental protocol"
+  ]
 }
