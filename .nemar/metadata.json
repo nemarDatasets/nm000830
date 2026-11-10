@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of coherent oscillations of cerebral blood volume (Tgavalekos et al. 2019)",
-  "description": "This dataset contains near-infrared spectroscopy (fNIRS) recordings from twenty-two healthy adults, used to study the dynamic relationship between prefrontal cerebral hemoglobin concentration (delta [HbT]) and systemic arterial blood pressure. Blood pressure was driven by cyclic inflation and deflation of thigh cuffs at 0.04-0.20 Hz, and the recordings support frequency-resolved analysis of coherent oscillations. The data are converted to BIDS-NIRS (SNIRF) and contain total hemoglobin changes only, with no raw intensity or HbO/HbR data.",
-  "methods_description": "Frequency-domain NIRS (ISS Oxiplex TS / Imagent; wavelengths 690 and 830 nm) was recorded over the prefrontal cortex, using either an 8-channel spatial mapping probe (8 subjects) or a single-channel probe (14 subjects). Arterial blood pressure was measured by finger plethysmography while thigh cuffs were cyclically inflated and deflated at 0.04-0.20 Hz.",
+  "description": "Near-infrared spectroscopy (NIRS) recordings of changes in total hemoglobin concentration ([HbT]) in the prefrontal cortex of twenty-two healthy adults, acquired together with systemic arterial blood pressure measured by finger plethysmography. Blood pressure was driven by cyclic inflation and deflation of thigh cuffs at frequencies of 0.04-0.20 Hz, allowing frequency-resolved analysis of coherent oscillations between cerebral blood volume and arterial pressure. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release accompanying Tgavalekos et al. (2019).",
+  "methods_description": "Frequency-domain NIRS (ISS Oxiplex TS / Imagent) was used to record prefrontal delta [HbT], either with a single-channel probe or an 8-channel spatial mapping probe. Wavelengths were 690 and 830 nm. Arterial blood pressure was measured by finger plethysmography during cyclic thigh-cuff inflation and deflation at 0.04-0.20 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,17 +18,13 @@
       "term": "fNIRS"
     },
     {
-      "term": "Near-Infrared Spectroscopy"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "Cerebral Blood Volume",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000071937"
+      "term": "cerebral blood volume"
     },
     {
-      "term": "Arterial Pressure",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062186"
+      "term": "arterial blood pressure"
     },
     {
       "term": "Hemoglobins",
@@ -36,7 +32,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
       "term": "coherent oscillations"
@@ -81,5 +79,15 @@
     ".xls",
     ".xlsx"
   ],
-  "source_hash": "b7f29a56d880c0f9387fe80a07d39dae45aa13b59f2a4755242b42c363e709ac"
+  "funding_references": [
+    {
+      "funder_name": "National Institutes of Health",
+      "award_number": "R01-NS095334"
+    },
+    {
+      "funder_name": "National Institutes of Health",
+      "award_number": "R21-EB020347"
+    }
+  ],
+  "source_hash": "9b02c321e936caa4af843438158c2de4d4b439eeabd36dcc0a6dd28620060d07"
 }
