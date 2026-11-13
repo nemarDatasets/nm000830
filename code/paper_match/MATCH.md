@@ -2,7 +2,7 @@
 
 - Paper: Kristen T. Tgavalekos (first author) (2019). Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects. PLoS ONE. https://doi.org/10.1371/journal.pone.0211710
 - Association: confirmed (data statement: PLOS ONE figshare collection 4398278 carries the paper's abstract (twenty-two healthy subjects, prefrontal [HbT] vs ABP) / deposit ReferencesAnd [...]; N: 22 healthy subjects / deposit 22 sub-* folders, 22 recordings; task: cyclic inflation/deflation of thigh cuffs at 0.04-0.20 Hz / deposit TaskName cuff; device: ISS OxiplexTS / Imagent frequency-domain; spatial mapping probe (8 channels, 8 subjects) or single-channel probe (14 subjects) / deposit 8 recordings wi [...]; authors: Tgavalekos, Pham, Krishnamurthy, Sassaroli, Fantini (Tufts) / deposit same five authors).
-- Match made by the facts lane against commit b537d06a66d752ac078c9a66fc4eea9d6e5959bb; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit b537d06a66d7 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
