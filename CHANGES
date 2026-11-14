@@ -1,3 +1,8 @@
+1.0.6
+  - Name changed to "fNIRS and blood pressure oscillations during thigh-cuff inflation in healthy participants (Tgavalekos et al. 2019)" (was "fNIRS of coherent oscillations of cerebral blood volume (Tgavalekos et al. 2019)"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+
 1.0.5
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
