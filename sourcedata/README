@@ -5,7 +5,7 @@
 - Source: figshare figshare_collection:4398278, DOI https://doi.org/10.1371/journal.pone.0211710, URL unknown
 - Title (repository metadata): Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects Frequency-resolv
 - Retrieved: 2026-11-04T04:37:37Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: unknown (unknown); see LICENCE-source.txt.
+- Licence stated by the source: CC-BY-4.0 (licence of the collection's member articles); see LICENCE-source.txt.
 - Files: 34 of 34 original files (49,815,683 of 49,815,683 bytes), same relative paths as released. Archives are kept as released (not unpacked).
 - Checksums: figshare_4398278/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 34}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 36 files) are not part of the release and are not included.
