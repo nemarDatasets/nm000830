@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and blood pressure oscillations during thigh-cuff inflation in healthy participants (Tgavalekos et al. 2019)",
-  "description": "This dataset contains near-infrared spectroscopy (fNIRS) recordings of changes in total hemoglobin concentration ([HbT]) in the prefrontal cortex of 22 healthy adults, together with systemic arterial blood pressure. Recordings were acquired during cyclic inflation and deflation of thigh cuffs at frequencies of 0.04-0.20 Hz. The data support frequency-resolved analysis of the coherent oscillations between cerebral blood volume and arterial pressure. This copy converts the public release to BIDS-NIRS in SNIRF format.",
-  "methods_description": "Prefrontal [HbT] was measured with a frequency-domain NIRS instrument (ISS Oxiplex TS / Imagent) using either an 8-channel spatial mapping probe (8 subjects) or a single-channel probe (14 subjects). Arterial blood pressure was measured with finger plethysmography during cyclic thigh-cuff inflation and deflation at 0.04-0.20 Hz. Signal tables were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains near-infrared spectroscopy (fNIRS) recordings of prefrontal cerebral total hemoglobin concentration changes ([HbT]) from 22 healthy human participants, converted to BIDS-NIRS (SNIRF) from a public figshare release. Oscillations were induced by cyclic inflation and deflation of thigh cuffs at frequencies of 0.04-0.20 Hz, as described in the associated paper, which analyzed the frequency-resolved coupling between cerebral hemodynamics and systemic arterial blood pressure. The cuff, heart rate and blood pressure columns of the source tables were not converted and remain only in the sourcedata folder.",
+  "methods_description": "Frequency-domain NIRS (ISS Oxiplex TS / Imagent) was used to measure prefrontal [HbT] at 690 and 830 nm, with either an 8-channel spatial mapping probe (8 subjects) or a single-channel probe (14 subjects). Arterial blood pressure was measured by finger plethysmography during cyclic thigh-cuff inflation and deflation at 0.04-0.20 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,10 +29,10 @@
       "term": "cerebral hemodynamics"
     },
     {
-      "term": "total hemoglobin"
+      "term": "thigh cuff"
     },
     {
-      "term": "thigh cuff"
+      "term": "total hemoglobin"
     },
     {
       "term": "Prefrontal Cortex",
@@ -89,5 +89,5 @@
     ".xls",
     ".xlsx"
   ],
-  "source_hash": "387a18b3363af0f35192fa5b07c7461bc428f0e93b1e119ccdfdb02aa0d49877"
+  "source_hash": "307ef1735c3a8fd9100797d81632921514abca78dbe958dad16409d028a70678"
 }
