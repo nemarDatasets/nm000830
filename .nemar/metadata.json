@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and blood pressure oscillations during thigh-cuff inflation in healthy participants (Tgavalekos et al. 2019)",
-  "description": "This dataset contains near-infrared spectroscopy (NIRS) recordings of total hemoglobin concentration changes ([HbT]) in the prefrontal cortex, collected from twenty-two healthy adults alongside systemic arterial blood pressure measured by finger plethysmography. Blood pressure oscillations were induced by cyclic inflation and deflation of thigh cuffs at frequencies between 0.04 and 0.20 Hz. The data support frequency-resolved analysis of the coherent relationship between cerebral blood volume and arterial pressure, and are provided in BIDS-NIRS format with SNIRF files.",
-  "methods_description": "Frequency-domain NIRS (ISS Oxiplex TS / Imagent) was recorded over the prefrontal cortex using either an 8-channel spatial mapping probe (8 subjects) or a single-channel probe (14 subjects). Arterial blood pressure was measured with finger plethysmography during cyclic thigh-cuff inflation and deflation at 0.04-0.20 Hz. Wavelengths were 690 and 830 nm.",
+  "description": "This dataset contains near-infrared spectroscopy (fNIRS) recordings of prefrontal cerebral total hemoglobin concentration changes ([HbT]) alongside systemic arterial blood pressure from twenty-two healthy human participants. Oscillations were induced by cyclic inflation and deflation of thigh cuffs at frequencies of 0.04-0.20 Hz. The data support frequency-resolved analysis of the coherent relationship between cerebral blood volume and arterial pressure, and are provided in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "Prefrontal [HbT] was measured with frequency-domain NIRS (ISS Oxiplex TS/Imagent; wavelengths 690 and 830 nm) using either a spatial mapping probe (8 channels, 8 subjects) or a single-channel probe (14 subjects). Arterial blood pressure was measured by finger plethysmography during cyclic thigh-cuff inflation and deflation at 0.04-0.20 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,15 +27,10 @@
       "term": "arterial blood pressure"
     },
     {
+      "term": "thigh-cuff inflation"
+    },
+    {
       "term": "total hemoglobin"
-    },
-    {
-      "term": "thigh cuff"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     }
   ],
   "related_identifiers": [
@@ -87,5 +82,5 @@
     ".xls",
     ".xlsx"
   ],
-  "source_hash": "ec4227687afcb93e831983e1b47dc4183d9723b66af745b08867ee26d7c1c5a3"
+  "source_hash": "1057ecee8a82d172eef1743a5862e37437905bb14c36632c753a361f552b72b0"
 }
