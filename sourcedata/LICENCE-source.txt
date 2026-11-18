@@ -2,4 +2,3 @@ Licence of the original release (figshare_collection:4398278) as stated by the s
 Licence URL: https://creativecommons.org/licenses/by/4.0/
 Licence statement source: figshare member article record (GET 2026-11-13)
 Redistribution (census reading of the licence): open
-This private NEMAR copy of the original files was approved by Bruno Aristimunha (24 Oct 2026, private copy allowed). It is not a publication or redistribution of the release; obtain the data from the original repository.
