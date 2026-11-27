@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects",
-  "description": "Near-infrared spectroscopy (NIRS) recordings of prefrontal cerebral total hemoglobin concentration changes ([HbT]) from 22 healthy adults, collected alongside systemic arterial blood pressure measured by finger plethysmography. Blood pressure was perturbed by cyclic inflation and deflation of thigh cuffs at frequencies between 0.04 and 0.20 Hz. The dataset supports frequency-resolved analysis of the coupling between cerebral blood volume oscillations and arterial pressure. It is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
-  "methods_description": "Prefrontal [HbT] was measured with frequency-domain NIRS (ISS Oxiplex TS / Imagent) at wavelengths of 690 and 830 nm, using either a single-channel probe (14 subjects) or an 8-channel spatial mapping probe (8 subjects). Arterial blood pressure was recorded by finger plethysmography during cyclic thigh-cuff inflation and deflation at 0.04-0.20 Hz.",
+  "description": "Near-infrared spectroscopy recordings of changes in total hemoglobin concentration ([HbT]) in the prefrontal cortex, together with systemic arterial blood pressure measured by finger plethysmography, from twenty-two healthy adults. Blood pressure was perturbed by cyclic inflation and deflation of thigh cuffs at frequencies of 0.04-0.20 Hz. The data support frequency-resolved analysis of the coherence between cerebral blood volume and arterial pressure oscillations. This copy is converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Frequency-domain NIRS (ISS Oxiplex TS / Imagent) at 690 and 830 nm recorded prefrontal [HbT] using either a spatial mapping probe (8 channels, 8 subjects) or a single-channel probe (14 subjects). Arterial blood pressure was recorded by finger plethysmography during cyclic thigh-cuff inflation and deflation at 0.04-0.20 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,24 +18,22 @@
       "term": "fNIRS"
     },
     {
-      "term": "Near-infrared spectroscopy"
-    },
-    {
-      "term": "Blood Pressure",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001794"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "cerebral hemodynamics"
     },
     {
-      "term": "total hemoglobin"
+      "term": "arterial blood pressure"
     },
     {
-      "term": "thigh-cuff occlusion"
+      "term": "thigh cuff"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "hemoglobin oscillations"
+    },
+    {
+      "term": "cerebral autoregulation"
     }
   ],
   "related_identifiers": [
@@ -88,5 +86,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "315145f230d45c7332faec3544387f35735935d8ef00be8c075e62ed221b733f"
+  "source_hash": "ec2a694e9b621398742bbc668f9f580d61da4df74b69038f358e88ab1ca3c176"
 }
