@@ -23,7 +23,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.1371/journal.pone.0211710"
+      "URL": "https://plos.figshare.com/articles/dataset/Frequency-resolved_analysis_of_coherent_oscillations_of_local_cerebral_blood_volume_measured_with_near-infrared_spectroscopy_and_systemic_arterial_pressure_in_healthy_human_subjects/7708514"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0211710).",
