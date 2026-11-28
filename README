@@ -3,7 +3,9 @@
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1371%2Fjournal.pone.0211710-blue)](https://doi.org/10.1371/journal.pone.0211710)
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-
+## Dataset type: derivative
+- dataset_description.json says DatasetType "derivative" because the release holds haemoglobin concentration changes (total haemoglobin only), not measured light intensities. The values are those of the release, unchanged.
+- The associated paper (text copy in sourcedata/paper/10.1371_journal.pone.0211710.txt) says: "The modified Beer Lambert law translated these intensity time traces into temporal traces of total hemoglobin concentration (Δ[HbT])." Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables.
 ## Original description (repository metadata, shortened)
 
 We report a study on twenty-two healthy human subjects of the dynamic relationship between cerebral hemoglobin concentration ([HbT]), measured with near-infrared spectroscopy (NIRS) in the prefrontal cortex, and systemic arterial blood pressure (ABP), measured with finger plethysmography. [HbT] is [...]

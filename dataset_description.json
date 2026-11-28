@@ -1,7 +1,7 @@
 {
   "Name": "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Kristen T. Tgavalekos",
@@ -14,6 +14,10 @@
     "https://doi.org/10.1371/journal.pone.0211710"
   ],
   "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds haemoglobin concentration changes (total haemoglobin only) and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.1371_journal.pone.0211710.txt) says: \"The modified Beer Lambert law translated these intensity time traces into temporal traces of total hemoglobin concentration (Δ[HbT]).\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
+    },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "ca02b73ce3",
@@ -34,5 +38,5 @@
     "National Institutes of Health, R01-NS095334",
     "National Institutes of Health, R21-EB020347"
   ],
-  "Version": "1.0.11"
+  "Version": "1.0.12"
 }
