@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects",
-  "description": "This dataset contains near-infrared spectroscopy (NIRS) recordings of changes in total hemoglobin concentration (delta [HbT]) in the prefrontal cortex, together with systemic arterial blood pressure, from 22 healthy human subjects. Arterial pressure oscillations were induced by cyclic inflation and deflation of thigh cuffs at frequencies of 0.04-0.20 Hz. The data support frequency-resolved analysis of the coherence between cerebral blood volume and arterial pressure oscillations. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
-  "methods_description": "Prefrontal [HbT] was measured with frequency-domain NIRS (ISS Oxiplex TS / Imagent) using either a single-channel probe or an 8-channel spatial mapping probe. Arterial blood pressure was measured by finger plethysmography. Oscillations were induced by cyclic thigh-cuff inflation and deflation at 0.04-0.20 Hz. The modified Beer-Lambert law converted intensity traces to total hemoglobin concentration changes.",
+  "description": "Near-infrared spectroscopy recordings of prefrontal total hemoglobin concentration changes (delta [HbT]) from 22 healthy adults, collected alongside finger-plethysmography arterial blood pressure during cyclic thigh-cuff inflation and deflation at 0.04-0.20 Hz. The data support a frequency-resolved analysis of the dynamic relationship between cerebral blood volume oscillations and systemic arterial pressure. This BIDS-NIRS derivative copy holds the released HbT time traces converted to SNIRF.",
+  "methods_description": "Frequency-domain NIRS (ISS Oxiplex TS / Imagent) was recorded over the prefrontal cortex with either a single-channel probe or an 8-channel spatial mapping probe, at wavelengths of 690 and 830 nm. Arterial blood pressure was measured by finger plethysmography during cyclic thigh-cuff inflation and deflation. The modified Beer-Lambert law converted intensity time traces into total hemoglobin concentration changes.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,13 +15,13 @@
   },
   "keywords": [
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "fNIRS"
     },
     {
-      "term": "cerebral blood volume"
+      "term": "Near-infrared spectroscopy"
+    },
+    {
+      "term": "Cerebral blood volume"
     },
     {
       "term": "Arterial Pressure",
@@ -29,13 +29,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D062186"
     },
     {
-      "term": "total hemoglobin"
+      "term": "Hemoglobins",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
+    },
+    {
+      "term": "Cerebral autoregulation"
     },
     {
       "term": "thigh cuff"
-    },
-    {
-      "term": "cerebral autoregulation"
     }
   ],
   "related_identifiers": [
@@ -88,5 +90,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "771e481c7516cb2b1a339b47b3f0886c18dfd954f264c252d4ad5b87dd99f179"
+  "source_hash": "6953f57563597e726820813f3d6c89b61a79524d0a06a0d51c208d6238dbd94d"
 }
