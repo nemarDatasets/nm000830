@@ -1,4 +1,4 @@
-# fNIRS and blood pressure oscillations during thigh-cuff inflation in healthy participants (Tgavalekos et al. 2019)
+# Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects Frequency-resolv
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1371%2Fjournal.pone.0211710-blue)](https://doi.org/10.1371/journal.pone.0211710)
 
@@ -10,6 +10,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 We report a study on twenty-two healthy human subjects of the dynamic relationship between cerebral hemoglobin concentration ([HbT]), measured with near-infrared spectroscopy (NIRS) in the prefrontal cortex, and systemic arterial blood pressure (ABP), measured with finger plethysmography. [HbT] is [...]
 
+
+## Citation and contact
+
+Kristen T. Tgavalekos, Thao Pham, Nishanth Krishnamurthy, Angelo Sassaroli, Sergio Fantini. "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects Frequency-resolv". https://plos.figshare.com/articles/dataset/Frequency-resolved_analysis_of_coherent_oscillations_of_local_cerebral_blood_volume_measured_with_near-infrared_spectroscopy_and_systemic_arterial_pressure_in_healthy_human_subjects/7708514. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: figshare (figshare_collection:4398278)
@@ -18,6 +23,17 @@ We report a study on twenty-two healthy human subjects of the dynamic relationsh
 - Publication year: 2019
 - Licence stated by the source: CC-BY-4.0
 - Associated paper: doi:10.1371/journal.pone.0211710 (Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects) [paper link (confirmed, repo;title)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The Tufts University Institutional Review Board approved the experimental protocol.
+
+
+## At a glance
+
+- 22 participant(s); 22 SNIRF recording(s); task(s): cuff; device (sidecar): ISS; sampling 9.9306 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
@@ -69,14 +85,12 @@ We report a study on twenty-two healthy human subjects of the dynamic relationsh
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout VARIES, 0 outlier recordings.
-- sourcedata/paper/10.1371_journal.pone.0211710.pdf: open-access PDF of the paper (CC-BY).
 
 ## Paper and verification
 
 - Paper: Kristen T. Tgavalekos (first author) (2019). Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects. PLoS ONE. https://doi.org/10.1371/journal.pone.0211710
 - Association with this dataset: confirmed (data statement: PLOS ONE figshare collection 4398278 carries the paper's abstract (twenty-two healthy subjects, prefrontal [HbT] vs ABP) / deposit ReferencesAnd [...]; N: 22 healthy subjects / deposit 22 sub-* folders, 22 recordings; task: cyclic inflation/deflation of thigh cuffs at 0.04-0.20 Hz / deposit TaskName cuff; device: ISS OxiplexTS / Imagent frequency-domain; spatial mapping probe (8 channels, 8 subjects) or single-channel probe (14 subjects) / deposit 8 recordings wi [...]; authors: Tgavalekos, Pham, Krishnamurthy, Sassaroli, Fantini (Tufts) / deposit same five authors).
 - Checked against this deposit at commit b537d06a66d7 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.1371_journal.pone.0211710.pdf, sourcedata/paper/10.1371_journal.pone.0211710.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (2): placement.n_channels (8, 1); participants.n (22).
 - Filled in from the paper (2): Manufacturer = ISS in *_nirs.json (22 files) (doi:10.1371/journal.pone.0211710, page 4, paragraph 17); EthicsApprovals = The Tufts University Institutional Review Board approved the experimental protocol in dataset_description.json (doi:10.1371/journal.pone.0211710, page 4, paragraph 15).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (8): device.model (OxiplexTS, Imagent); device.wavelengths_nm (690, 830); placement.sd_distance_mm (35); placement.holder (flexible probe placed against the forehead (single-location or 8-channel spatial [...]); placement.regions (prefrontal cortex); participants.age_range (21, 51); participants.age_unit (years); participants.population (adults).

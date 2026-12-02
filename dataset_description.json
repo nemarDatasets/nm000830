@@ -1,5 +1,5 @@
 {
-  "Name": "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects",
+  "Name": "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects Frequency-resolv",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -38,5 +38,5 @@
     "National Institutes of Health, R01-NS095334",
     "National Institutes of Health, R21-EB020347"
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.14"
 }
