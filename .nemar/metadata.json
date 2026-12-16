@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects Frequency-resolv",
-  "description": "This dataset contains near-infrared spectroscopy (NIRS) recordings of total hemoglobin concentration changes (delta [HbT]) from the prefrontal cortex of twenty-two healthy human subjects. It was collected alongside finger plethysmography measurements of systemic arterial blood pressure to study the frequency-resolved dynamic relationship between cerebral blood volume and arterial pressure during a cuff task. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release, holding processed hemoglobin traces and no raw light intensities.",
-  "methods_description": "Continuous-wave NIRS (ISS device, wavelengths 690 and 830 nm) was recorded over the prefrontal cortex at about 9.93 Hz. The modified Beer-Lambert law converted the intensity traces to total hemoglobin concentration changes. Arterial blood pressure was measured by finger plethysmography during a cuff protocol.",
+  "description": "This dataset contains near-infrared spectroscopy (NIRS) recordings of total hemoglobin concentration changes (delta [HbT]) from the prefrontal cortex of twenty-two healthy human subjects, with the aim of characterizing the dynamic relationship between cerebral hemoglobin concentration and systemic arterial blood pressure. Systemic arterial pressure was measured by finger plethysmography. The data were converted to BIDS-NIRS (SNIRF) from a public figshare release and are provided as derivative, processed hemoglobin traces rather than raw light intensities.",
+  "methods_description": "Prefrontal cortex NIRS (wavelengths 690 and 830 nm) was recorded with an ISS device at about 9.93 Hz in 22 healthy subjects during a cuff task. The modified Beer-Lambert law converted intensity time traces into total hemoglobin concentration changes (delta [HbT]). Arterial blood pressure was measured by finger plethysmography.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,13 +21,16 @@
       "term": "near-infrared spectroscopy"
     },
     {
+      "term": "cerebral hemodynamics"
+    },
+    {
       "term": "total hemoglobin"
     },
     {
-      "term": "arterial blood pressure"
-    },
-    {
-      "term": "cerebral hemodynamics"
+      "term": "Arterial Pressure",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062186"
     },
     {
       "term": "Prefrontal Cortex",
@@ -35,7 +38,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "cerebral blood volume"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -74,6 +77,7 @@
     "84.59 MB (80 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -86,5 +90,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "ce856bec35c512d46ea1ff26a2d54ee50278aca9a1aa1c769f7d4ae43f14ffcb"
+  "source_hash": "8fbe29eb460d8e06fa4a3853de97a17f3edf05bdd959fd701964d584265543dd"
 }
