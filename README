@@ -13,7 +13,7 @@ We report a study on twenty-two healthy human subjects of the dynamic relationsh
 
 ## Citation and contact
 
-Kristen T. Tgavalekos, Thao Pham, Nishanth Krishnamurthy, Angelo Sassaroli, Sergio Fantini. "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects Frequency-resolv". https://plos.figshare.com/articles/dataset/Frequency-resolved_analysis_of_coherent_oscillations_of_local_cerebral_blood_volume_measured_with_near-infrared_spectroscopy_and_systemic_arterial_pressure_in_healthy_human_subjects/7708514. This deposit is a signal-identical BIDS conversion of that release.
+Kristen T. Tgavalekos, Thao Pham, Nishanth Krishnamurthy, Angelo Sassaroli, Sergio Fantini. "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects Frequency-resolv". https://plos.figshare.com/articles/dataset/Frequency-resolved_analysis_of_coherent_oscillations_of_local_cerebral_blood_volume_measured_with_near-infrared_spectroscopy_and_systemic_arterial_pressure_in_healthy_human_subjects/7708514. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -33,7 +33,7 @@ Kristen T. Tgavalekos, Thao Pham, Nishanth Krishnamurthy, Angelo Sassaroli, Serg
 
 ## At a glance
 
-- 22 participant(s); 22 SNIRF recording(s); task(s): cuff; device (sidecar): ISS; sampling 9.9306 Hz (conversion is signal-identical; details in Conversion below).
+- 22 participant(s); 22 SNIRF recording(s); task(s): cuff; device (sidecar): ISS; sampling 9.9306 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
