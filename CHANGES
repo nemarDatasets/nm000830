@@ -1,4 +1,5 @@
 1.0.14 2026-12-02
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Enrichment: Name 'Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects' -> author title.
   - Enrichment: README citation section.
   - Enrichment: README licence/ethics status.
