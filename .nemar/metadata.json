@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects",
-  "description": "A derivative BIDS-NIRS conversion of a public fNIRS release containing total haemoglobin concentration changes (delta [HbT]) recorded from the forehead of 22 healthy adults. Participants underwent cyclic inflation and deflation of pneumatic thigh cuffs at 0.04-0.20 Hz to induce systemic arterial pressure oscillations. The data support frequency-resolved analysis of coherent oscillations between local cerebral blood volume and systemic arterial pressure.",
-  "methods_description": "Near-infrared spectroscopy was acquired over the prefrontal cortex with an ISS OxiplexTS (10 participants) or ISS Imagent (12 participants) at 690 and 830 nm with a 35 mm source-detector distance. Pneumatic thigh cuffs were cyclically inflated and deflated at 0.04-0.20 Hz. The modified Beer-Lambert law was used to convert light intensities to total hemoglobin concentration changes. The released values were stored unchanged in SNIRF format.",
+  "description": "A derivative BIDS-NIRS conversion of a public near-infrared spectroscopy release containing total haemoglobin concentration changes (delta [HbT]) from the prefrontal cortex of 22 healthy participants. Recordings were made during cyclic inflation and deflation of pneumatic thigh cuffs at 0.04-0.20 Hz, so the data support frequency-resolved analysis of coherent oscillations between cerebral blood volume and systemic arterial pressure.",
+  "methods_description": "Prefrontal NIRS was recorded with ISS OxiplexTS (10 participants) or ISS Imagent (12 participants) instruments at 690 and 830 nm with a 35 mm source-detector distance. Pneumatic thigh cuffs were inflated and deflated cyclically at 0.04-0.20 Hz. The modified Beer-Lambert law converted light intensities into total haemoglobin concentration changes. The released values were stored unchanged in SNIRF files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,20 +21,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "Cerebral Blood Volume",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000071937"
+      "term": "cerebral blood volume"
+    },
+    {
+      "term": "arterial pressure"
     },
     {
       "term": "total hemoglobin"
     },
     {
-      "term": "Arterial Pressure",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062186"
-    },
-    {
-      "term": "cerebral hemodynamics"
+      "term": "cerebral autoregulation"
     },
     {
       "term": "thigh cuff oscillations"
@@ -54,7 +50,7 @@
     {
       "identifier": "10.1371/journal.pone.0211710",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
@@ -86,5 +82,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "159ef23b98f0e620ae8083d704f2746227b508b99af73769b5b0f8e94e0653b0"
+  "source_hash": "e6df5796cb10e98479b67ecb5ba1e393c7765849edd76542938c9e855ca0c5f5"
 }
