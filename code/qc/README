@@ -1,4 +1,4 @@
-# Quality checks of this copy (enrich lane, qc.py)
+# Quality checks of this copy
 
 ## Units (units.json)
 
@@ -8,7 +8,7 @@
 - Events: 0 events in 0 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
 - Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".
 
-## Channels (channels.json, recordings.tsv, PNG)
+## Channels (channels.json, recordings.tsv)
 
 - Channels per recording: {"1": 14, "8": 8}; subjects 22; recordings per subject {"1": 22}.
 - Sources used {"1": 14, "8": 8}, detectors used {"1": 14, "8": 8}, S-D pairs {"1": 14, "8": 8}, wavelengths {"690,830": 22}.

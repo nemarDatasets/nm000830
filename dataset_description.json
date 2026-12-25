@@ -1,5 +1,5 @@
 {
-  "Name": "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects Frequency-resolv",
+  "Name": "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -16,10 +16,10 @@
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",
-      "Description": "The release holds haemoglobin concentration changes (total haemoglobin only) and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.1371_journal.pone.0211710.txt) says: \"The modified Beer Lambert law translated these intensity time traces into temporal traces of total hemoglobin concentration (\u0394[HbT]).\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
+      "Description": "The release holds haemoglobin concentration changes (total haemoglobin only) and no measured light intensities; this copy converts the released values unchanged. The associated paper (doi:10.1371/journal.pone.0211710) says: \"The modified Beer Lambert law translated these intensity time traces into temporal traces of total hemoglobin concentration (Δ[HbT]).\""
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "ca02b73ce3",
       "CodeURL": "https://github.com/nemarDatasets/nm000830/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -28,10 +28,11 @@
   "SourceDatasets": [
     {
       "URL": "https://plos.figshare.com/articles/dataset/Frequency-resolved_analysis_of_coherent_oscillations_of_local_cerebral_blood_volume_measured_with_near-infrared_spectroscopy_and_systemic_arterial_pressure_in_healthy_human_subjects/7708514",
+      "DOI": "10.1371/journal.pone.0211710",
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0211710).",
+  "HowToAcknowledge": "Please cite the source data record (Figshare article 7708514, version 1) and the associated paper (doi:10.1371/journal.pone.0211710).",
   "EthicsApprovals": [
     "The Tufts University Institutional Review Board approved the experimental protocol"
   ],
@@ -39,5 +40,5 @@
     "National Institutes of Health, R01-NS095334",
     "National Institutes of Health, R21-EB020347"
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }

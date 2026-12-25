@@ -1,12 +1,11 @@
 #!/usr/bin/env bash
-# Re-run the BIDS conversion of figshare_collection_4398278 from sourcedata/figshare_4398278/ (converter commit ca02b73ce3).
-# usage: bash code/conversion/run.sh <deposit root (this dataset)> <new output dir> [work dir]
-# Needs python 3.12 with code/conversion/requirements.txt. The converter reads the census record of the release
-# (code/conversion/inputs/); reproduce.py points it at sourcedata/figshare_4398278/ instead of the campaign path
-# (/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare_collection/4398278). Archives are staged (extracted) into the work dir. Output is a new BIDS tree; compare with this one.
+# Re-run the BIDS conversion (converter commit ca02b73ce3) from a local download of the source release:
+# https://plos.figshare.com/articles/dataset/Frequency-resolved_analysis_of_coherent_oscillations_of_local_cerebral_blood_volume_measured_with_near-infrared_spectroscopy_and_systemic_arterial_pressure_in_healthy_human_subjects/7708514
+# usage: bash code/conversion/run.sh <dataset root> <downloaded release dir> <new output dir> [work dir]
+# Needs python 3.12 with code/conversion/requirements.txt. The source files are not shipped in this repository.
 set -euo pipefail
-ROOT=$(cd "$1" && pwd); OUT=$2; WORK=${3:-$(mktemp -d)}
+ROOT=$(cd "$1" && pwd); SRC=$(cd "$2" && pwd); OUT=$3; WORK=${4:-$(mktemp -d)}
 HERE=$ROOT/code/conversion
 cd "$HERE/scripts"
-python "$HERE/reproduce.py" --id figshare_collection_4398278 --source "$ROOT/sourcedata/figshare_4398278" --inputs "$HERE/inputs" \
+python "$HERE/reproduce.py" --id figshare_collection_4398278 --source "$SRC" --inputs "$HERE/inputs" \
   --out "$OUT" --work "$WORK" --config "fnirs_bids/configs/figshare_collection_4398278.json" --commit ca02b73ce3

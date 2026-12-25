@@ -1,103 +1,43 @@
-# Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects Frequency-resolv
+# Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
-
-[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1371%2Fjournal.pone.0211710-blue)](https://doi.org/10.1371/journal.pone.0211710)
-
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-## Dataset type: derivative
-- dataset_description.json says DatasetType "derivative" because the release holds haemoglobin concentration changes (total haemoglobin only), not measured light intensities. The values are those of the release, unchanged.
-- The associated paper (text copy in sourcedata/paper/10.1371_journal.pone.0211710.txt) says: "The modified Beer Lambert law translated these intensity time traces into temporal traces of total hemoglobin concentration (Δ[HbT])." Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables.
-## Original description (repository metadata, shortened)
-
-We report a study on twenty-two healthy human subjects of the dynamic relationship between cerebral hemoglobin concentration ([HbT]), measured with near-infrared spectroscopy (NIRS) in the prefrontal cortex, and systemic arterial blood pressure (ABP), measured with finger plethysmography. [HbT] is [...]
-
-
-## Citation and contact
-
-Kristen T. Tgavalekos, Thao Pham, Nishanth Krishnamurthy, Angelo Sassaroli, Sergio Fantini. "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects Frequency-resolv". https://plos.figshare.com/articles/dataset/Frequency-resolved_analysis_of_coherent_oscillations_of_local_cerebral_blood_volume_measured_with_near-infrared_spectroscopy_and_systemic_arterial_pressure_in_healthy_human_subjects/7708514. This deposit is a converted from upstream recordings BIDS conversion of that release.
+Derivative BIDS-NIRS copy of a public fNIRS release: 22 participants, 22 SNIRF recordings, one per participant, 10.175 h in total. The release holds total-haemoglobin concentration changes (delta [HbT]), not measured light intensities, so `DatasetType` is `derivative`. The released values are stored unchanged.
 
 ## Source
 
-- Repository: figshare (figshare_collection:4398278)
-- Dataset DOI: https://doi.org/10.1371/journal.pone.0211710
-- Creators (repository metadata): Kristen T. Tgavalekos; Thao Pham; Nishanth Krishnamurthy; Angelo Sassaroli; Sergio Fantini
-- Publication year: 2019
-- Licence stated by the source: CC-BY-4.0
-- Associated paper: doi:10.1371/journal.pone.0211710 (Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects) [paper link (confirmed, repo;title)]
+- Data record: Figshare article 7708514, version 1, "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects". https://plos.figshare.com/articles/dataset/Frequency-resolved_analysis_of_coherent_oscillations_of_local_cerebral_blood_volume_measured_with_near-infrared_spectroscopy_and_systemic_arterial_pressure_in_healthy_human_subjects/7708514
+- DOI of the data record: Figshare lists https://doi.org/10.1371/journal.pone.0211710 for this article. It is the same DOI as the paper, because PLOS deposits supporting information under the paper DOI; the article number 7708514 and version 1 identify the data record.
+- Authors: Kristen T. Tgavalekos, Thao Pham, Nishanth Krishnamurthy, Angelo Sassaroli, Sergio Fantini.
+- Associated paper: Tgavalekos et al. (2019), PLOS ONE, https://doi.org/10.1371/journal.pone.0211710
 
+## License
 
-## Licence and ethics status (2026-12-01)
+CC BY 4.0, as stated by the Figshare record. The full text is in `LICENSE`. Reuse must credit the authors above.
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: The Tufts University Institutional Review Board approved the experimental protocol.
+## Ethics
 
+The paper states: "The Tufts University Institutional Review Board approved the experimental protocol, and the subjects provided written informed consent prior to the experiment."
 
-## At a glance
+## Privacy
 
-- 22 participant(s); 22 SNIRF recording(s); task(s): cuff; device (sidecar): ISS; sampling 9.9306 Hz (conversion is converted from upstream recordings; details in Conversion below).
+`participants.tsv` holds participant labels only. The SNIRF files and sidecars carry no names or acquisition dates. The current version contains no spreadsheets, images or documents. Earlier commits held the public Figshare files (22 workbooks, 10 figure TIFFs and 2 tables), three quality-control plots and the open-access paper PDF; these were removed and remain available from Figshare and PLOS.
 
-## Contents of this copy
+## Contents
 
-- Recordings converted: 22 of 22 selected (table files in the release); subjects: 22; total duration: 10.175 h.
-- fNIRS recording files found by the census, by format: {'table': 22}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'tif': 10, 'xls': 2}. They stay available from the source repository.
-- Tasks (BIDS task labels): cuff.
-- BIDS channel types in the converted files (channel count over all runs): {'MISC': 78}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+- Task `cuff`: cyclic inflation and deflation of pneumatic thigh cuffs at frequencies of 0.04-0.20 Hz.
+- Channels: 78 in total, HbT in micromolar, BIDS type MISC. 8 recordings have 8 channels (`sub-01` to `sub-08`) and 14 have 1 channel (`sub-09` to `sub-22`).
+- Sampling frequency of the released signals: 9.9306 Hz in 11 recordings, 12.5 Hz in 10 and 6.25 Hz in 1. The paper text does not state an acquisition rate.
+- Device: ISS OxiplexTS (10 participants) or ISS Imagent (12 participants), wavelengths 690 and 830 nm, source-detector distance 35 mm, probe on the forehead over the prefrontal cortex, according to the paper.
+- Events: none. The release carries no event markers.
+- `code/` holds the conversion, processing, review and quality-control files. `derivatives/neuralreport/` holds a per-recording signal check computed with h5py.
 
-## Participants
+## Scope of the conversion
 
-- participants.tsv lists the 22 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
-- The collection includes 'Table 1.xls' (Summary of subjects: subject number, sex, age, stimulation frequencies, number of channels, subject position); it is not converted into participants.tsv. That S-file sNNN belongs to subject NNN of Table 1 is assumed, not stated by the source.
+- Converted: the time, and the `Ch_<k>` delta [HbT] columns, of sheet `time_traces` in all 22 workbooks (one per participant).
+- Not converted: the cuff, heart-rate and blood-pressure columns, the transfer-function sheets (`Ch_<k>_TF`), the 10 figures and the 2 summary tables. Get them from the Figshare source.
+- No signal was filtered, resampled, cropped or rescaled during conversion.
 
-## Conversion
+## Known limitations
 
-- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR/HbT; BIDS types NIRSCWHBO/NIRSCWHBR, HbT as MISC); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a).
-- PLOS ONE S-file workbook, sheet time_traces: time (s), cuff (normalized), heart rate (bpm), blood pressure (mmHg) and Ch_<k>- delta [HbT] (micromolar) columns; other sheets (Ch_<k>_TF) are transfer-function results and are not converted.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 0 of 22 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Notes from the readers: probe wavelengths [690.0, 830.0] nm (hemoglobin-only source file) from paper: paper: 2. Methods > 2.2 Experimental protocol and data acquisition | Europe PMC ; signal table without a probe layout: source/detector indices are the table channel numbers.
-
-## Known issues
-
-- 22 of 22 converted files do not open with mne.io.read_raw_snirf (MNE-Python): HbT (or another processed type) is in the main SNIRF data block and mne.io.read_raw_snirf reads only optical density or HbO/HbR there (the BIDS validator accepts them).
-- The release holds only total haemoglobin changes (delta [HbT], micromolar) and no HbO/HbR or raw intensity, so no SNIRF layout opens in MNE-Python: MNE reads processed data only as optical density or HbO/HbR and has no HbT channel type. The HbT values are stored as released (dataTypeLabel HbT, BIDS type MISC) and open with any SNIRF/HDF5 reader.
-
-## Optode positions
-
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
-- Census position class: (e) none.
-
-## Events
-
-- 0 events over all runs.
-- The fNIRS files of this release carry no event markers.
-
-## Known gaps
-
-- one S-file per recording; the S-file number is used as subject label (22 files, census participants 22), the file-to-participant mapping is not stated.
-- 12-column workbooks (s001-s008) hold 8 channels named 'Ch_<k>: delta [HbT] (micromolar)', the 5-column ones one channel 'Ch_1- delta [HbT] (micromolar)'; both spellings are selected.
-- cuff, heart rate and blood pressure columns are not converted (no events); sampling interval differs between files (census 6.25, 9.93, 12.5 Hz), time is taken from the time column.
-- the 2 .xls and 10 .tif files of the collection are not converted.
-
-## Source data, code and quality checks (version 1.0.2)
-
-- sourcedata/figshare_4398278/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout VARIES, 0 outlier recordings.
-
-## Paper and verification
-
-- Paper: Kristen T. Tgavalekos (first author) (2019). Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects. PLoS ONE. https://doi.org/10.1371/journal.pone.0211710
-- Association with this dataset: confirmed (data statement: PLOS ONE figshare collection 4398278 carries the paper's abstract (twenty-two healthy subjects, prefrontal [HbT] vs ABP) / deposit ReferencesAnd [...]; N: 22 healthy subjects / deposit 22 sub-* folders, 22 recordings; task: cyclic inflation/deflation of thigh cuffs at 0.04-0.20 Hz / deposit TaskName cuff; device: ISS OxiplexTS / Imagent frequency-domain; spatial mapping probe (8 channels, 8 subjects) or single-channel probe (14 subjects) / deposit 8 recordings wi [...]; authors: Tgavalekos, Pham, Krishnamurthy, Sassaroli, Fantini (Tufts) / deposit same five authors).
-- Checked against this deposit at commit b537d06a66d7 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Agrees (2): placement.n_channels (8, 1); participants.n (22).
-- Filled in from the paper (2): Manufacturer = ISS in *_nirs.json (22 files) (doi:10.1371/journal.pone.0211710, page 4, paragraph 17); EthicsApprovals = The Tufts University Institutional Review Board approved the experimental protocol in dataset_description.json (doi:10.1371/journal.pone.0211710, page 4, paragraph 15).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (8): device.model (OxiplexTS, Imagent); device.wavelengths_nm (690, 830); placement.sd_distance_mm (35); placement.holder (flexible probe placed against the forehead (single-location or 8-channel spatial [...]); placement.regions (prefrontal cortex); participants.age_range (21, 51); participants.age_unit (years); participants.population (adults).
-- Disagrees (0): nothing.
-- Ethics (paper): "The Tufts University Institutional Review Board approved the experimental protocol" (doi:10.1371/journal.pone.0211710, page 4, paragraph 15); consent: "the subjects provided written informed consent prior to the experiment".
-## SNIRF container notes
-- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
-- `mne.io.read_raw_snirf` (MNE-Python 1.13.2) still does not open these files because of their content (a data type or chromophore set the released reader does not accept; see mne-tools/mne-python pull requests 14562 and 14608). h5py or a SNIRF library reads them; they pass the pysnirf2 validator.
+- The release gives no optode positions. `optodes.tsv` coordinates are n/a and the SNIRF positions are NaN. Source and detector indices are channel numbers of the export, not optode identities.
+- `mne.io.read_raw_snirf` does not open these files because MNE-Python has no HbT channel type. Read them with h5py or a SNIRF library.
+- The paper's demographic table is not copied into `participants.tsv`.

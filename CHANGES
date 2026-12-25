@@ -1,5 +1,13 @@
-1.0.14 2026-12-02
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+1.0.15	2026-12-25
+  - Name and README title are now the exact title of Figshare article 7708514 version 1, stated once.
+  - SourceDatasets gives the data record URL, DOI and version; README separates the data record from the paper.
+  - README rewritten: corrected the sampling rates (9.9306, 12.5 and 6.25 Hz) and channel counts, removed the outdated licence caveat, and stated what was and was not converted.
+  - NEMAR administrators removed sourcedata/ (original source files); README and code/ no longer rely on it.
+  - Replaced local machine paths and contact addresses in code/ with placeholders.
+  - Replaced the placeholder report in derivatives/neuralreport/ with a per-recording signal check.
+  - No recording, channel or event file changed.
+
+1.0.14	2026-12-02
   - Enrichment: Name 'Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects' -> author title.
   - Enrichment: README citation section.
   - Enrichment: README licence/ethics status.
@@ -8,15 +16,15 @@
   - Enrichment: removed stale file reference sourcedata/paper/10.1371_journal.pone.0211710.pdf from README.
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
-1.0.13 2026-11-28
+1.0.13	2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
-1.0.12 2026-11-28
+1.0.12	2026-11-28
   - DatasetType set to derivative: the release holds haemoglobin concentration changes (total haemoglobin only), not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
-1.0.11
+1.0.11	2026-11-18
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
-1.0.10
+1.0.10	2026-11-18
   - Version 1.0.10 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
 1.0.9

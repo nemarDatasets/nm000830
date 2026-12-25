@@ -1,11 +1,12 @@
 {
-  "Name": "nm000830 NeuralReport",
-  "BIDSVersion": "1.9.0",
+  "Name": "Signal check of the SNIRF recordings",
+  "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "GeneratedBy": [
     {
-      "Name": "NeuralReport",
-      "Version": "1.0.0"
+      "Name": "h5py signal check",
+      "Version": "3.16.0",
+      "Description": "Per-recording sampling, duration, range, non-finite and flat-channel checks computed from the SNIRF arrays"
     }
   ]
 }

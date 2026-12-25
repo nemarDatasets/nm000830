@@ -1,9 +1,9 @@
 # Review packet: figshare_collection_4398278
 
 - cid: figshare_collection:4398278 | family: table | census format: generic:xlsx | device: unknown | licence: unknown | census hours 10.18 | census participants 22
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/figshare_collection_4398278/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/ca02b73ce3/scripts/fnirs_bids (commit ca02b73ce3)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/ca02b73ce3/scripts/fnirs_bids/configs/figshare_collection_4398278.json
+- BIDS tree: /path/to/fnirs-bids-20261104/work/figshare_collection_4398278/bids
+- converter snapshot: /path/to/fnirs-bids-20261104/code/ca02b73ce3/scripts/fnirs_bids (commit ca02b73ce3)
+- dataset config: /path/to/fnirs-bids-20261104/code/ca02b73ce3/scripts/fnirs_bids/configs/figshare_collection_4398278.json
 
 ## Gate report
 ```json
