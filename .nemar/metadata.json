@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects Frequency-resolv",
-  "description": "This dataset contains near-infrared spectroscopy (NIRS) recordings of total hemoglobin concentration changes (delta [HbT]) from the prefrontal cortex of twenty-two healthy human subjects, with the aim of characterizing the dynamic relationship between cerebral hemoglobin concentration and systemic arterial blood pressure. Systemic arterial pressure was measured by finger plethysmography. The data were converted to BIDS-NIRS (SNIRF) from a public figshare release and are provided as derivative, processed hemoglobin traces rather than raw light intensities.",
-  "methods_description": "Prefrontal cortex NIRS (wavelengths 690 and 830 nm) was recorded with an ISS device at about 9.93 Hz in 22 healthy subjects during a cuff task. The modified Beer-Lambert law converted intensity time traces into total hemoglobin concentration changes (delta [HbT]). Arterial blood pressure was measured by finger plethysmography.",
+  "description": "This dataset contains near-infrared spectroscopy (NIRS) recordings of total hemoglobin concentration changes (delta [HbT]) from the prefrontal cortex of 22 healthy human subjects, collected during a thigh-cuff task. It is intended for frequency-resolved analysis of the dynamic relationship between cerebral blood volume and systemic arterial blood pressure. The data are a BIDS-NIRS (SNIRF) conversion of a public figshare release.",
+  "methods_description": "Prefrontal cortex NIRS measured with an ISS device at wavelengths of 690 and 830 nm. Intensity traces were converted to total hemoglobin concentration changes using the modified Beer-Lambert law. Arterial blood pressure was measured with finger plethysmography, and cuff stimulation was applied at different frequencies. The sampling rate was about 9.93 Hz in most files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,10 +15,10 @@
   },
   "keywords": [
     {
-      "term": "fNIRS"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "fNIRS"
     },
     {
       "term": "cerebral hemodynamics"
@@ -27,18 +27,15 @@
       "term": "total hemoglobin"
     },
     {
-      "term": "Arterial Pressure",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062186"
+      "term": "arterial blood pressure"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
-      "term": "SNIRF"
+      "term": "Hemoglobins",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
     }
   ],
   "related_identifiers": [
@@ -74,7 +71,7 @@
     "nirs"
   ],
   "sizes": [
-    "84.59 MB (80 files)"
+    "37.08 MB (46 files)"
   ],
   "formats": [
     ".html",
@@ -83,12 +80,9 @@
     ".py",
     ".sh",
     ".snirf",
-    ".tif",
     ".tsv",
     ".txt",
-    ".xls",
-    ".xlsx",
     ".yml"
   ],
-  "source_hash": "8fbe29eb460d8e06fa4a3853de97a17f3edf05bdd959fd701964d584265543dd"
+  "source_hash": "4b0f1346f61f5a5f9e534bf685f5b057c457e1aac849df8179410a9f1b1583ee"
 }
