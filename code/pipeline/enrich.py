@@ -46,7 +46,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
 R5 = '/path/to/fnirs500-20261103'
-R6 = '/path/to/fnirs-bids-20261104'
+R6 = '/path/to/fnirs-bids'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 HERE = os.path.dirname(os.path.abspath(__file__))

@@ -25,7 +25,7 @@ The paper states: "The Tufts University Institutional Review Board approved the 
 
 - Task `cuff`: cyclic inflation and deflation of pneumatic thigh cuffs at frequencies of 0.04-0.20 Hz.
 - Channels: 78 in total, HbT in micromolar, BIDS type MISC. 8 recordings have 8 channels (`sub-01` to `sub-08`) and 14 have 1 channel (`sub-09` to `sub-22`).
-- Sampling frequency of the released signals: 9.9306 Hz in 11 recordings, 12.5 Hz in 10 and 6.25 Hz in 1. The paper text does not state an acquisition rate.
+- Sampling frequency of the released signals: 9.93 Hz in 11 recordings (9.9306 in the sidecars), 12.5 Hz in 10 and 6.25 Hz in 1. The paper text does not state an acquisition rate.
 - Device: ISS OxiplexTS (10 participants) or ISS Imagent (12 participants), wavelengths 690 and 830 nm, source-detector distance 35 mm, probe on the forehead over the prefrontal cortex, according to the paper.
 - Events: none. The release carries no event markers.
 - `code/` holds the conversion, processing, review and quality-control files. `derivatives/neuralreport/` holds a per-recording signal check computed with h5py.

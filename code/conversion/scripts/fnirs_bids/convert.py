@@ -1,6 +1,6 @@
 """Convert one census fNIRS dataset to BIDS-NIRS (BIDS 1.10).
 
-Usage (inside a Voyager Job):
+Usage (inside a cluster Job):
   python -m fnirs_bids.convert --id <plan id> --out <bids dir> --work <work dir> [--config configs/<id>.json]
          [--commit <sha>] [--limit N]
 
@@ -39,7 +39,7 @@ from .snirf_io import (apply_type_override, read_snirf, read_snirf_all_blocks, s
 from .stage import Stager
 
 R5 = '/path/to/fnirs500-20261103'
-R6 = '/path/to/fnirs-bids-20261104'
+R6 = '/path/to/fnirs-bids'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 FORMAT_PRIORITY = ['snirf', 'nirs', 'nirx']

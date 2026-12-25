@@ -1,7 +1,7 @@
 {
  "id": "figshare_collection_4398278",
  "qc_version": "qc-1",
- "tree": "/path/to/fnirs-bids-20261104/work/figshare_collection_4398278/bids",
+ "tree": "/path/to/fnirs-bids/workdir/figshare_collection_4398278/bids",
  "n_recordings": 22,
  "n_read": 22,
  "read_errors": [],

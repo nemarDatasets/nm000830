@@ -1,7 +1,7 @@
 1.0.15	2026-12-25
   - Name and README title are now the exact title of Figshare article 7708514 version 1, stated once.
-  - SourceDatasets gives the data record URL, DOI and version; README separates the data record from the paper.
-  - README rewritten: corrected the sampling rates (9.9306, 12.5 and 6.25 Hz) and channel counts, removed the outdated licence caveat, and stated what was and was not converted.
+  - SourceDatasets gives the data record URL and version; README separates the data record from the paper.
+  - README rewritten: corrected the sampling rates (9.93, 12.5 and 6.25 Hz) and channel counts, removed the outdated licence caveat, and stated what was and was not converted.
   - NEMAR administrators removed sourcedata/ (original source files); README and code/ no longer rely on it.
   - Replaced local machine paths and contact addresses in code/ with placeholders.
   - Replaced the placeholder report in derivatives/neuralreport/ with a per-recording signal check.
@@ -13,7 +13,7 @@
   - Enrichment: README licence/ethics status.
   - Enrichment: README at-a-glance.
   - Enrichment: removed 4 doc/image files.
-  - Enrichment: removed stale file reference sourcedata/paper/10.1371_journal.pone.0211710.pdf from README.
+  - Enrichment: removed stale file reference to the paper PDF from README.
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
 1.0.13	2026-11-28
@@ -22,7 +22,7 @@
 1.0.12	2026-11-28
   - DatasetType set to derivative: the release holds haemoglobin concentration changes (total haemoglobin only), not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
 1.0.11	2026-11-18
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+  - source-file folder (LICENCE-source.txt): removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
 1.0.10	2026-11-18
   - Version 1.0.10 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
@@ -51,20 +51,20 @@
 
 1.0.3
   - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit b537d06a66d7; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.1371_journal.pone.0211710.txt (CC-BY).
+  - source-file folder (paper) added: 10.1371_journal.pone.0211710.txt (CC-BY).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: Manufacturer added to 22 sidecar files (descriptive fields stated by the paper); no value from the data changed.
 
 1.0.2
-  - sourcedata/figshare_4398278/ unchanged (34 files).
+  - source-file folder (figshare_4398278) unchanged (34 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
   - Name changed to "fNIRS of coherent oscillations of cerebral blood volume (Tgavalekos et al. 2019)" (was "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects").
-  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+  - the subject-label table moved from the review files to the source-file folder (participant-code mapping only in sourcedata).
 
 1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (34 files, 49,815,683 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - sourcedata/ added: the original release files exactly as downloaded (34 files, 49,815,683 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (source-file folder (README)).
   - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
+  - source-file folder (paper) added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
   - code/qc/ added: unit check OK; channel layout VARIES, 0 outlier recordings.
 
 1.0.0
