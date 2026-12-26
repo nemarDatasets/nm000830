@@ -50,7 +50,7 @@
   - dataset_description.json: Funding added (2 entries), copied verbatim (funder and award) from the Crossref record of the source dataset (doi:10.1371/journal.pone.0211710).
 
 1.0.3
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit b537d06a66d7; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
+  - Paper/report match (Bruno 2026-11-08): internal paper-match notes (match.json: the facts-lane match made against commit b537d06a66d7; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
   - source-file folder (paper) added: 10.1371_journal.pone.0211710.txt (CC-BY).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: Manufacturer added to 22 sidecar files (descriptive fields stated by the paper); no value from the data changed.
