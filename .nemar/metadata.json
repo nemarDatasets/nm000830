@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frequency-resolved analysis of coherent oscillations of local cerebral blood volume, measured with near-infrared spectroscopy, and systemic arterial pressure in healthy human subjects",
-  "description": "A derivative BIDS-NIRS conversion of a public near-infrared spectroscopy release containing total haemoglobin concentration changes (delta [HbT]) from the prefrontal cortex of 22 healthy participants. Recordings were made during cyclic inflation and deflation of pneumatic thigh cuffs at 0.04-0.20 Hz, so the data support frequency-resolved analysis of coherent oscillations between cerebral blood volume and systemic arterial pressure.",
-  "methods_description": "Prefrontal NIRS was recorded with ISS OxiplexTS (10 participants) or ISS Imagent (12 participants) instruments at 690 and 830 nm with a 35 mm source-detector distance. Pneumatic thigh cuffs were inflated and deflated cyclically at 0.04-0.20 Hz. The modified Beer-Lambert law converted light intensities into total haemoglobin concentration changes. The released values were stored unchanged in SNIRF files.",
+  "description": "A derivative BIDS-NIRS conversion of a public fNIRS release containing total-haemoglobin concentration changes (delta [HbT]) from 22 healthy participants. Recordings were acquired over the prefrontal cortex during cyclic inflation and deflation of pneumatic thigh cuffs at 0.04-0.20 Hz. The data support frequency-resolved analysis of coherent oscillations between local cerebral blood volume and systemic arterial pressure.",
+  "methods_description": "Near-infrared spectroscopy was recorded on the forehead over the prefrontal cortex with ISS OxiplexTS or ISS Imagent devices at 690 and 830 nm, with a 35 mm source-detector distance. Pneumatic thigh cuffs were inflated and deflated cyclically at 0.04-0.20 Hz. Total haemoglobin changes were derived with the modified Beer-Lambert law and stored unchanged in SNIRF files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,16 +24,18 @@
       "term": "cerebral blood volume"
     },
     {
-      "term": "arterial pressure"
+      "term": "total hemoglobin"
     },
     {
-      "term": "total hemoglobin"
+      "term": "arterial pressure"
     },
     {
       "term": "cerebral autoregulation"
     },
     {
-      "term": "thigh cuff oscillations"
+      "term": "Hemoglobins",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
     }
   ],
   "related_identifiers": [
@@ -69,7 +71,7 @@
     "nirs"
   ],
   "sizes": [
-    "37.08 MB (46 files)"
+    "17.19 MB (23 files)"
   ],
   "formats": [
     ".html",
@@ -82,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e6df5796cb10e98479b67ecb5ba1e393c7765849edd76542938c9e855ca0c5f5"
+  "source_hash": "c9eb6b167995af14477b69e3ae62726747ee02d57f4af56c2fa5c35a7bd94c07"
 }
